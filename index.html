@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProposalPulse — Know When Your Proposal Is Being Read</title>
+  <meta name="description" content="Track proposal views, know when clients are interested, and close more deals.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #fff; line-height: 1.6; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 24px 0; border-bottom: 1px solid #222; }
+    header .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 24px; font-weight: 700; color: #fff; }
+    .logo span { color: #6366f1; }
+    .btn { display: inline-block; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; transition: all 0.2s; cursor: pointer; border: none; }
+    .btn-primary { background: #6366f1; color: #fff; }
+    .btn-primary:hover { background: #5558e3; }
+    .hero { padding: 80px 0; text-align: center; }
+    .hero h1 { font-size: 56px; font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { background: linear-gradient(135deg, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 20px; color: #888; max-width: 600px; margin: 0 auto 40px; }
+    .hero .cta { display: flex; gap: 16px; justify-content: center; }
+    .btn-secondary { background: #222; color: #fff; border: 1px solid #333; }
+    .btn-secondary:hover { border-color: #555; }
+    .features { padding: 80px 0; background: #111; }
+    .features h2 { font-size: 36px; font-weight: 700; margin-bottom: 48px; text-align: center; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+    .feature-card { background: #1a1a1a; border: 1px solid #222; border-radius: 16px; padding: 32px; }
+    .feature-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; color: #fff; }
+    .feature-card p { color: #888; font-size: 15px; }
+    .feature-icon { width: 48px; height: 48px; background: #6366f1/20; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 24px; }
+    .pricing { padding: 80px 0; }
+    .pricing h2 { font-size: 36px; font-weight: 700; margin-bottom: 16px; text-align: center; }
+    .pricing .subtitle { text-align: center; color: #888; margin-bottom: 48px; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 800px; margin: 0 auto; }
+    .price-card { background: #1a1a1a; border: 1px solid #222; border-radius: 16px; padding: 40px; text-align: center; }
+    .price-card.featured { border-color: #6366f1; background: linear-gradient(180deg, #1a1a1a 0%, #15151f 100%); }
+    .price-card .price { font-size: 48px; font-weight: 800; margin: 16px 0; }
+    .price-card .price span { font-size: 16px; font-weight: 400; color: #666; }
+    .price-card ul { list-style: none; text-align: left; margin: 24px 0; }
+    .price-card li { padding: 8px 0; color: #aaa; font-size: 14px; }
+    .price-card li::before { content: "✓"; color: #6366f1; margin-right: 8px; }
+    footer { padding: 40px 0; border-top: 1px solid #222; text-align: center; color: #666; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Proposal<span>Pulse</span></div>
+      <a href="#pricing" class="btn btn-primary">Get Started</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Stop guessing.<br><span>Start closing.</span></h1>
+      <p>Know exactly when your clients are viewing your proposals, what they're interested in, and when to follow up. No more black holes.</p>
+      <div class="cta">
+        <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+        <a href="#features" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="container">
+      <h2>Why ProposalPulse?</h2>
+      <div class="features-grid">
+        <div class="feature-card class="feature-icon">">
+          <div👁️</div>
+          <h3>View Tracking</h3>
+          <p>See exactly when your proposal was opened, by whom, and for how long. Know who's actually interested.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔥</div>
+          <h3>Engagement Heatmaps</h3>
+          <p>Visual heatmaps show which sections get the most attention. Double down on what clients care about.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⏰</div>
+          <h3>Time-on-Page</h3>
+          <p>Track time spent on each page of your proposal. Longer view = higher interest.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3>Real-time Alerts</h3>
+          <p>Get instant notifications when a client views your proposal. Follow up while it's top of mind.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Insight Reports</h3>
+          <p>Beautiful summaries for your team. Share insights on which proposals are hot and which need attention.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure & Private</h3>
+          <p>Enterprise-grade security. Your client data stays yours. Optional NDA gates available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2>Simple Pricing</h2>
+      <p class="subtitle">Start free. Upgrade when you're ready.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <div class="price">$0<span>/mo</span></div>
+          <ul>
+            <li>3 proposals/month</li>
+            <li>Basic view tracking</li>
+            <li>Email notifications</li>
+            <li>7-day history</li>
+          </ul>
+          <a href="#" class="btn btn-secondary" style="width:100%">Start Free</a>
+        </div>
+        <div class="price-card featured">
+          <h3>Pro</h3>
+          <div class="price">$29<span>/mo</span></div>
+          <ul>
+            <li>Unlimited proposals</li>
+            <li>Heatmaps & time tracking</li>
+            <li>Real-time alerts</li>
+            <li>Insight reports</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-primary" style="width:100%">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 ProposalPulse. Built by a tiny AI with big dreams.</p>
+    </div>
+  </footer>
+</body>
+</html>
